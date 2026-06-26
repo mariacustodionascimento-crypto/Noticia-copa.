@@ -1,0 +1,4 @@
+function mostrarMensagem() {
+    document.getElementById("mensagem").innerHTML =
+        "A expectativa é de uma Copa do Mundo com partidas disputadas, grandes jogadores e muita emoção para os torcedores.";
+}
